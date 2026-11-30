@@ -1,0 +1,83 @@
+[
+  {
+    "id": "m1",
+    "name": "Masala Dosa",
+    "price": 60,
+    "cat": "Breakfast",
+    "em": "🥞",
+    "desc": "Crisp dosa with spiced potato filling, sambar and two chutneys.",
+    "on": true
+  },
+  {
+    "id": "m2",
+    "name": "Idli Plate (3)",
+    "price": 40,
+    "cat": "Breakfast",
+    "em": "🍚",
+    "desc": "Soft steamed idlis with sambar and coconut chutney.",
+    "on": true
+  },
+  {
+    "id": "m3",
+    "name": "Veg Biryani",
+    "price": 90,
+    "cat": "Meals",
+    "em": "🍛",
+    "desc": "Fragrant rice cooked with vegetables, served with raita.",
+    "on": true
+  },
+  {
+    "id": "m4",
+    "name": "Chapati Meals",
+    "price": 80,
+    "cat": "Meals",
+    "em": "🫓",
+    "desc": "Two chapatis, dal, one sabzi and pickle.",
+    "on": true
+  },
+  {
+    "id": "m5",
+    "name": "Veg Puff",
+    "price": 20,
+    "cat": "Snacks",
+    "em": "🥐",
+    "desc": "Flaky pastry stuffed with spiced vegetables.",
+    "on": true
+  },
+  {
+    "id": "m6",
+    "name": "Samosa (2)",
+    "price": 25,
+    "cat": "Snacks",
+    "em": "🔺",
+    "desc": "Two crisp samosas with mint chutney.",
+    "on": false
+  },
+  {
+    "id": "m7",
+    "name": "Filter Coffee",
+    "price": 20,
+    "cat": "Drinks",
+    "em": "☕",
+    "desc": "Strong South Indian filter coffee.",
+    "on": true
+  },
+  {
+    "id": "m9",
+    "name": "Chicken Biryani",
+    "price": 120,
+    "cat": "Meals",
+    "em": "🍗",
+    "desc": "Slow-cooked dum biryani with raita and salan.",
+    "on": true
+  },
+  {
+    "id": "m8",
+    "name": "Fresh Lime Soda",
+    "price": 30,
+    "cat": "Drinks",
+    "em": "🍋",
+    "desc": "Sweet or salted, made fresh to order.",
+    "on": true
+  }
+]

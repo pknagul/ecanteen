@@ -1,0 +1,15 @@
+{
+  "name": "ecanteen-backend",
+  "version": "1.0.0",
+  "description": "ECANTEEN - order ahead, skip the queue. Node backend + web app.",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "lint": "node --check server.js && node --check scripts/build.js",
+    "test": "node --test",
+    "build": "node scripts/build.js"
+  }
+}

@@ -1,0 +1,22 @@
+# Render Blueprint: Render reads this file when you create the service from your GitHub repo.
+services:
+  - type: web
+    name: ecanteen
+    runtime: docker          # builds the Dockerfile in this repo
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true         # redeploy on every push to the main branch
+    envVars:
+      - key: SESSION_SECRET  # signs staff login tokens
+        generateValue: true
+      - key: DATA_DIR
+        value: /data
+      # Optional: change the staff logins (default demo users are STAFF01/1234 and STAFF02/5678)
+      # - key: STAFF_USERS
+      #   sync: false
+      #   (value example: {"STAFF01":{"pw":"my-new-pin","name":"Lakshmi"}})
+    # Paid plans only: keep orders across restarts/deploys.
+    # disk:
+    #   name: ecanteen-data
+    #   mountPath: /data
+    #   sizeGB: 1
